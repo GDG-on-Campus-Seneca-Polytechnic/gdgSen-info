@@ -53,7 +53,10 @@ Keep answers short: they are printed on the platforms. Mix easy and silly ones s
 
 ## Running it on your own machine
 
+Install the pinned Wrangler from the lockfile first:
+
 ```bash
+npm ci
 npx wrangler dev
 ```
 
@@ -70,6 +73,7 @@ npx wrangler login
 Then, from this folder:
 
 ```bash
+npm ci
 npx wrangler deploy
 ```
 
